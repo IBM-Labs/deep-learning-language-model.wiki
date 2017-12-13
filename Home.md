@@ -21,6 +21,8 @@ add intro here
 Madison J. Myers
 https://www.linkedin.com/in/madisonjmyers/
 
+Jeremy Nixon
+
 ## Code
 
 https://github.com/MadisonJMyers/Training-a-Deep-Learning-Language-Model-Using-Keras-and-Tensorflow
