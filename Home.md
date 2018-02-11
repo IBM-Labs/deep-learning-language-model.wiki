@@ -21,7 +21,7 @@ add intro here
 
 ## Code
 
-https://github.com/IBM/deep-learning-language-model
+* https://github.com/IBM/deep-learning-language-model
 
 ## Overview
 
@@ -36,7 +36,7 @@ This journey was created for data scientists and data lovers who are interested 
 
 ## Link to architecture diagram:
 
-![](https://github.com/IBM/deep-learning-language-model/blob/master/architecture.png)
+![](https://raw.githubusercontent.com/IBM/deep-learning-language-model/master/doc/source/images/architecture.png)
 
 ## Included Components
 
