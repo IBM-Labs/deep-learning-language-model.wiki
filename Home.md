@@ -1,8 +1,6 @@
-# Welcome to the Training a Deep Learning Language Model Using Keras and Tensorflow wiki!
+## Using Deep Learning to Generate Restaurant Reviews
 
-## Using Deep Learning to Generate Text
-
-This pattern will guide you through downloading your data, installing Tensorflow and Keras and training a deep learning language model.
+This pattern will guide you through downloading data, installing Tensorflow and Keras, and training a deep learning language model.
 
 ## Short Description
 
@@ -18,14 +16,12 @@ add intro here
 
 ## Author
 
-Madison J. Myers
-https://www.linkedin.com/in/madisonjmyers/
-
-Jeremy Nixon
+* [Madison J. Myers](https://www.linkedin.com/in/madisonjmyers/)
+* [Jeremy Nixon](https://www.linkedin.com/in/jeremyvnixon/)
 
 ## Code
 
-https://github.com/MadisonJMyers/Training-a-Deep-Learning-Language-Model-Using-Keras-and-Tensorflow
+https://github.com/IBM/deep-learning-language-model
 
 ## Overview
 
@@ -40,7 +36,7 @@ This journey was created for data scientists and data lovers who are interested 
 
 ## Link to architecture diagram:
 
-https://github.com/MadisonJMyers/Training-a-Deep-Learning-Language-Model-Using-Keras-and-Tensorflow/blob/master/doc/source/images/architecture.png
+![](https://github.com/IBM/deep-learning-language-model/blob/master/architecture.png)
 
 ## Included Components
 
