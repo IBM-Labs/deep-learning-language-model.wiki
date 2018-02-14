@@ -53,7 +53,7 @@ This journey was created for data scientists and data lovers who are interested 
 
 ## Blog
 
-TBD
+http://developer.ibm.com/code/?p=31636&preview=1&_ppp=addc60aa37
 
 ## Links
 * [Create Data Science Experience Notebooks](https://datascience.ibm.com/docs/content/analyze-data/creating-notebooks.html)
